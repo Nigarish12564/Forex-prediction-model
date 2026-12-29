@@ -62,10 +62,8 @@ The results suggest strong persistence in historical exchange-rate levels. A hig
 | File | Description |
 |---|---|
 | `app.py` | Streamlit application prototype |
-| `forex-prediction.ipynb` | Research notebook and experiments |
-| `forex-prediction.png` | Research infographic generated using NotebookLM |
-| `forex_model.pkl` | Exported Linear Regression model and preprocessing objects |
-| `requirements.txt` | Python dependencies |
+| `forex_prediction_notebook.ipynb` | Research notebook and experiments |
+| `EUR_USD_Exchange_Rate_Forecasting_Analysis.png` | Research infographic generated using NotebookLM |
 | `README.md` | Project documentation |
 
 ## Running the Application Locally
